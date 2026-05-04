@@ -5695,6 +5695,10 @@ function ChemicalEquilibriumVirtualLab({
                 </p>
                 <div className="mt-4 grid gap-3 md:grid-cols-3">
                   {detailedInsights.filter((insight) => {
+                    // Show all insights including Inference 3, 4, 5 for Basic Flame Analysis
+                    if (isBasicFlameAnalysis) {
+                      return insight.hint !== "Inference 6"; // Hide only Inference 6 for flame test
+                    }
                     if ((activeHalide === "I" || activeHalide === "S") && resolvedDryTestMode === "acid") {
                       return insight.hint === "Inference 1";
                     }
@@ -5847,6 +5851,10 @@ function ChemicalEquilibriumVirtualLab({
                   <div className="text-[11px] font-semibold uppercase tracking-[0.3em] text-slate-500">Observation Highlights</div>
                   <ul className="mt-4 space-y-3">
                     {observationHighlights.filter((highlight, index) => {
+                      // Show all highlights including Inference 3, 4, 5 for Basic Flame Analysis
+                      if (isBasicFlameAnalysis) {
+                        return !highlight.includes("Inference 6"); // Hide only Inference 6 for flame test
+                      }
                       if (activeHalide === "Cl" && resolvedDryTestMode === "acid") {
                         return !highlight.includes("Inference 3") && !highlight.includes("Inference 4") && !highlight.includes("Inference 5") && !highlight.includes("Inference 6");
                       }
