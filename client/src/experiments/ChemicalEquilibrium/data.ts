@@ -347,6 +347,86 @@ export const BASIC_DRY_TEST_STEPS: ExperimentStep[] = [
     completed: false,
     duration: "3 minutes",
   },
+  {
+    id: 12,
+    title: "Observe the color change at the spotting transfer",
+    description:
+      "Note the specific color that develops at the junction between the rod and the test tube contents, confirming the presence of specific basic radicals.",
+    completed: false,
+    duration: "3 minutes",
+  },
+  {
+    id: 13,
+    title: "Record observations for Group I radicals",
+    description:
+      "Document any precipitate formation, color changes, or other observations related to Group I cations (Pb²⁺) in your experiment notes.",
+    completed: false,
+    duration: "3 minutes",
+  },
+  {
+    id: 14,
+    title: "Reset the workbench for Group II testing",
+    description:
+      "Clear the current setup to prepare for testing Group II cations (Cu²⁺, As³⁺) with fresh glassware and reagents.",
+    completed: false,
+    duration: "3 minutes",
+  },
+  {
+    id: 15,
+    title: "Prepare a new test tube with salt sample",
+    description:
+      "Place a fresh test tube on the workbench and add a new portion of the salt sample for Group II radical identification.",
+    completed: false,
+    duration: "3 minutes",
+  },
+  {
+    id: 16,
+    title: "Add reagent for Group II identification",
+    description:
+      "Introduce the appropriate reagent to test for the presence of Group II cations, observing color changes or precipitate formation.",
+    completed: false,
+    duration: "3 minutes",
+  },
+  {
+    id: 17,
+    title: "Heat the mixture and observe reactions",
+    description:
+      "Gently heat the sample with the added reagent, noting any color shifts or new precipitate forms that indicate specific cations.",
+    completed: false,
+    duration: "3 minutes",
+  },
+  {
+    id: 18,
+    title: "Document Group II observations",
+    description:
+      "Record detailed observations of Group II radical behavior, including any color changes, precipitate dissolution, or gas evolution.",
+    completed: false,
+    duration: "3 minutes",
+  },
+  {
+    id: 19,
+    title: "Test for Group III and IV cations",
+    description:
+      "Continue the systematic testing process by preparing fresh samples and adding appropriate reagents to identify Group III (Fe³⁺, Al³⁺, Mn²⁺) and Group IV cations (Zn²⁺, Mn²⁺, Co²⁺, Ni²⁺).",
+    completed: false,
+    duration: "3 minutes",
+  },
+  {
+    id: 20,
+    title: "Record observations for Group III and IV",
+    description:
+      "Document all observations, color changes, and precipitate characteristics for Group III and Group IV cations in your experiment log.",
+    completed: false,
+    duration: "3 minutes",
+  },
+  {
+    id: 21,
+    title: "Complete analysis and prepare conclusions",
+    description:
+      "Review all observations and inferences from the basic radicals dry tests, compile your findings, and prepare a comprehensive summary of the identified cations and their characteristic reactions.",
+    completed: false,
+    duration: "5 minutes",
+  },
 ];
 
 export const PHHClExperiment: ChemicalEquilibriumExperiment = {
