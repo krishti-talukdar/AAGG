@@ -551,7 +551,7 @@ export default function ChemicalEquilibriumApp({
     : FLAME_TEST_SECTIONS;
 
   const limitSaltAnalysisProgressSteps = (steps: ExperimentStep[]) =>
-    experiment.id === ChemicalEquilibriumData.id ? steps.slice(0, 6) : steps;
+    experiment.id === ChemicalEquilibriumData.id ? steps.slice(0, 21) : steps;
 
   const activeStepDetails =
     isDryTestExperiment && activeDryTestMode === "basic"
